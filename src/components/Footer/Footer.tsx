@@ -23,7 +23,9 @@ const Footer = () => {
       </div>
 
       <div className="relative z-10 flex flex-col items-center text-lumeritz-gold/80 mb-4">
-        <span className="font-serif text-xl tracking-[0.2em]">Lúmeritz</span>
+        <span className="font-serif text-xl tracking-[0.2em]">
+          EsLu Creations
+        </span>
         <span className="font-sans text-[8px] uppercase tracking-[0.3em]">
           Invitaciones Digitales
         </span>
